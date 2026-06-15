@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WanderIndia — Explore the Soul of India</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="nav__logo">Wander<span>India</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--outline">Plan a Trip</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero__overlay"></div>
+      <img
+        src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1600&q=80&fm=webp"
+        alt="Taj Mahal reflecting in water at sunrise, Agra, India"
+        class="hero__bg"
+        width="1600"
+        height="900"
+      />
+      <div class="hero__content">
+        <p class="hero__eyebrow">Your Journey Awaits</p>
+        <h1 class="hero__title">Discover the <em>Soul</em><br/>of India</h1>
+        <p class="hero__subtitle">
+          From snow-capped Himalayan passes to sun-kissed Goan shores —
+          every corner of India tells a story worth living.
+        </p>
+        <div class="hero__actions">
+          <a href="#destinations" class="btn btn--primary">Explore Destinations</a>
+          <a href="#experiences" class="btn btn--ghost">View Experiences</a>
+        </div>
+      </div>
+      <div class="hero__stats" aria-label="Quick stats">
+        <div class="stat">
+          <span class="stat__number">28+</span>
+          <span class="stat__label">States</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">500+</span>
+          <span class="stat__label">Destinations</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">12k+</span>
+          <span class="stat__label">Happy Travellers</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== INTRO / WHY US ========== -->
+    <section class="intro" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="intro__grid">
+          <div class="intro__text">
+            <p class="section-eyebrow">Why WanderIndia</p>
+            <h2 id="intro-heading" class="section-title">Travel Curated with Local Expertise</h2>
+            <p class="intro__body">
+              We are not an aggregator. Every itinerary is crafted by people who have
+              actually walked the ghats of Varanasi at dawn, slept under Kashmir skies,
+              and eaten fresh seafood straight off a Goan beach. We connect you with
+              India as it truly is — not as a postcard.
+            </p>
+            <ul class="feature-list" role="list">
+              <li class="feature-list__item">
+                <span class="feature-list__icon" aria-hidden="true">✦</span>
+                Handpicked local guides at every destination
+              </li>
+              <li class="feature-list__item">
+                <span class="feature-list__icon" aria-hidden="true">✦</span>
+                Flexible itineraries — solo, couples, or groups
+              </li>
+              <li class="feature-list__item">
+                <span class="feature-list__icon" aria-hidden="true">✦</span>
+                24/7 on-ground support across India
+              </li>
+            </ul>
+          </div>
+          <div class="intro__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1548013146-72479768bada?w=700&q=80&fm=webp"
+              alt="Colourful boats moored along the Varanasi ghats at dawn"
+              class="intro__image"
+              width="700"
+              height="500"
+            />
+            <div class="intro__badge">
+              <span class="intro__badge-number">10+</span>
+              <span class="intro__badge-text">Years of<br/>expertise</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DESTINATIONS SECTION ========== -->
+    <section class="destinations" id="destinations" aria-labelledby="destinations-heading">
+      <div class="container">
+        <p class="section-eyebrow">Top Picks</p>
+        <h2 id="destinations-heading" class="section-title">Featured Destinations</h2>
+        <p class="section-subtitle">Handpicked escapes across the length and breadth of India.</p>
+
+        <div class="destinations__grid">
+
+          <!-- Card 1 — Goa -->
+          <article class="dest-card dest-card--featured" aria-label="Destination: Goa">
+            <img
+              src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900&q=80&fm=webp"
+              alt="Aerial view of a golden Goa beach lined with palm trees"
+              class="dest-card__image"
+              width="900"
+              height="600"
+            />
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Beach Escape</span>
+              <h3 class="dest-card__title">Goa</h3>
+              <p class="dest-card__desc">
+                Sun, sand, and soul. Goa blends Portuguese heritage with laid-back
+                beach culture into one unforgettable coastline experience.
+              </p>
+              <div class="dest-card__meta">
+                <span>📍 West Coast</span>
+                <span>🌤 Nov – Mar</span>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Explore Package</a>
+            </div>
+          </article>
+
+          <!-- Card 2 — Kashmir -->
+          <article class="dest-card" aria-label="Destination: Kashmir">
+            <img
+              src="https://images.unsplash.com/photo-1564638012698-f0a9c32c7dea?w=700&q=80&fm=webp"
+              alt="Dal Lake in Kashmir with wooden houseboats and snow-capped mountains in the background"
+              class="dest-card__image"
+              width="700"
+              height="500"
+            />
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Mountain Heaven</span>
+              <h3 class="dest-card__title">Kashmir</h3>
+              <p class="dest-card__desc">
+                Shikara rides on Dal Lake, saffron fields, and the majestic
+                Himalayas — Kashmir is paradise, not a metaphor.
+              </p>
+              <div class="dest-card__meta">
+                <span>📍 North India</span>
+                <span>🌤 Apr – Oct</span>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Explore Package</a>
+            </div>
+          </article>
+
+          <!-- Card 3 — Rajasthan -->
+          <article class="dest-card" aria-label="Destination: Rajasthan">
+            <img
+              src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=700&q=80&fm=webp"
+              alt="Amber Fort in Jaipur, Rajasthan illuminated at golden hour"
+              class="dest-card__image"
+              width="700"
+              height="500"
+            />
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Royal Heritage</span>
+              <h3 class="dest-card__title">Rajasthan</h3>
+              <p class="dest-card__desc">
+                Forts, dunes, and royal palaces. Rajasthan is India's grandest
+                stage — every street feels like a scene from another century.
+              </p>
+              <div class="dest-card__meta">
+                <span>📍 Northwest India</span>
+                <span>🌤 Oct – Feb</span>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Explore Package</a>
+            </div>
+          </article>
+
+          <!-- Card 4 — Kerala -->
+          <article class="dest-card" aria-label="Destination: Kerala">
+            <img
+              src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=700&q=80&fm=webp"
+              alt="Traditional Kerala houseboat gliding through lush green backwaters"
+              class="dest-card__image"
+              width="700"
+              height="500"
+            />
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Backwater Bliss</span>
+              <h3 class="dest-card__title">Kerala</h3>
+              <p class="dest-card__desc">
+                Houseboat cruises, tea plantations, and Ayurvedic retreats —
+                Kerala is where India slows down and breathes deeply.
+              </p>
+              <div class="dest-card__meta">
+                <span>📍 South India</span>
+                <span>🌤 Sep – Mar</span>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Explore Package</a>
+            </div>
+          </article>
+
+          <!-- Card 5 — Spiti Valley -->
+          <article class="dest-card" aria-label="Destination: Spiti Valley">
+            <img
+              src="https://images.unsplash.com/photo-1626014303735-9e3aa45a01f0?w=700&q=80&fm=webp"
+              alt="Key Monastery perched on a rocky hilltop in Spiti Valley with arid mountains behind"
+              class="dest-card__image"
+              width="700"
+              height="500"
+            />
+            <div class="dest-card__body">
+              <span class="dest-card__tag">Off-Beat Adventure</span>
+              <h3 class="dest-card__title">Spiti Valley</h3>
+              <p class="dest-card__desc">
+                Ancient monasteries, 4500m high passes, and a silence so
+                profound it rearranges your thoughts. The last Himalayan secret.
+              </p>
+              <div class="dest-card__meta">
+                <span>📍 Himachal Pradesh</span>
+                <span>🌤 Jun – Sep</span>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Explore Package</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCES SECTION ========== -->
+    <section class="experiences" id="experiences" aria-labelledby="experiences-heading">
+      <div class="container">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 id="experiences-heading" class="section-title">Travel Experiences</h2>
+        <div class="experiences__grid">
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">🏔</div>
+            <h3 class="exp-card__title">Adventure Treks</h3>
+            <p class="exp-card__desc">Roopkund, Markha Valley, Kedarkantha — guided treks for all fitness levels.</p>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">🛕</div>
+            <h3 class="exp-card__title">Cultural Immersion</h3>
+            <p class="exp-card__desc">Live with local families, learn folk arts, and attend festival celebrations.</p>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">🍛</div>
+            <h3 class="exp-card__title">Food Trails</h3>
+            <p class="exp-card__desc">Street food walks, cooking classes, and curated thali tours across states.</p>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">🌿</div>
+            <h3 class="exp-card__title">Wellness Retreats</h3>
+            <p class="exp-card__desc">Yoga in Rishikesh, Ayurveda in Kerala, and meditation in Himalayan monasteries.</p>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">🚂</div>
+            <h3 class="exp-card__title">Scenic Rail Journeys</h3>
+            <p class="exp-card__desc">Darjeeling Toy Train, Palace on Wheels — rail travel as the destination itself.</p>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true">📸</div>
+            <h3 class="exp-card__title">Photography Tours</h3>
+            <p class="exp-card__desc">Expert-led photography expeditions timed to the golden hours and festivals.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <p class="section-eyebrow">Through the Lens</p>
+        <h2 id="gallery-heading" class="section-title">Moments From the Road</h2>
+      </div>
+      <div class="gallery__grid" role="list" aria-label="Travel photo gallery">
+
+        <figure class="gallery__item gallery__item--tall" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1574236170880-fb0da2c7c984?w=600&q=80&fm=webp"
+            alt="Camel caravan silhouetted against Rajasthan desert dunes at sunset"
+            width="600"
+            height="800"
+          />
+        </figure>
+
+        <figure class="gallery__item" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80&fm=webp"
+            alt="Snow-covered Himalayan mountain peaks reflecting in a clear alpine lake"
+            width="600"
+            height="400"
+          />
+        </figure>
+
+        <figure class="gallery__item" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1470596630965-4e4eb43a8add?w=600&q=80&fm=webp"
+            alt="Colourful prayer flags blowing in the wind over a Himalayan pass"
+            width="600"
+            height="400"
+          />
+        </figure>
+
+        <figure class="gallery__item gallery__item--wide" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1527838832700-5059252407fa?w=900&q=80&fm=webp"
+            alt="Vibrant crowd at a traditional Indian festival with flower offerings"
+            width="900"
+            height="400"
+          />
+        </figure>
+
+        <figure class="gallery__item" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80&fm=webp"
+            alt="Peaceful Ayurvedic massage setup with candles and green leaves in Kerala"
+            width="600"
+            height="400"
+          />
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <p class="section-eyebrow">Traveller Stories</p>
+        <h2 id="testimonials-heading" class="section-title">What Our Guests Say</h2>
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">
+              "The Kashmir trip was unlike anything I had ever experienced.
+              The Dal Lake morning, the houseboat, the food — every detail was
+              thoughtfully arranged. WanderIndia made it effortless."
+            </p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Priya Sharma</span>
+              <span class="testimonial__trip">Kashmir — 8 days</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">
+              "I was solo and nervous. The team was on call at every stop.
+              Goa gave me sunsets I'll sketch for the rest of my life.
+              Already planning my Kerala trip with them."
+            </p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Rohan Mehta</span>
+              <span class="testimonial__trip">Goa — 5 days</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">
+              "Spiti Valley was hard — in the best possible way. The team's
+              local knowledge was priceless. We reached Key Monastery at dusk
+              and nothing has been the same since."
+            </p>
+            <footer class="testimonial__author">
+              <span class="testimonial__name">Ananya Rao</span>
+              <span class="testimonial__trip">Spiti Valley — 10 days</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT / CTA SECTION ========== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info">
+            <p class="section-eyebrow">Let's Begin</p>
+            <h2 id="contact-heading" class="section-title">Plan Your Perfect Trip</h2>
+            <p class="contact__body">
+              Tell us your dream and we'll map it. Whether it's a solo
+              adventure, a honeymoon, or a family holiday — we'll take
+              care of every detail so you just have to show up.
+            </p>
+            <address class="contact__details">
+              <p>📧 hello@wanderindia.in</p>
+              <p>📞 +91 98765 43210</p>
+              <p>📍 New Delhi, India</p>
+            </address>
+          </div>
+          <div class="contact__form-wrap">
+            <div class="contact__form">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Aarav Gupta" />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="destination" class="form-label">Dream Destination</label>
+                <select id="destination" name="destination" class="form-input">
+                  <option value="">Select a destination…</option>
+                  <option value="goa">Goa</option>
+                  <option value="kashmir">Kashmir</option>
+                  <option value="rajasthan">Rajasthan</option>
+                  <option value="kerala">Kerala</option>
+                  <option value="spiti">Spiti Valley</option>
+                  <option value="other">Somewhere else!</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Tell us more</label>
+                <textarea id="message" name="message" class="form-input form-input--textarea" rows="4" placeholder="Dates, group size, special requests…"></textarea>
+              </div>
+              <button type="button" class="btn btn--primary btn--full">Send My Enquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__logo">Wander<span>India</span></p>
+          <p class="footer__tagline">Every road in India leads somewhere extraordinary.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <h3 class="footer__nav-title">Explore</h3>
+          <ul role="list">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="Company navigation">
+          <h3 class="footer__nav-title">Company</h3>
+          <ul role="list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer__social">
+          <h3 class="footer__nav-title">Follow Us</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="YouTube">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 WanderIndia. All rights reserved. | DecodeLabs Internship — Project 1</p>
+    </div>
+  </footer>
+
+</body>
+</html>
